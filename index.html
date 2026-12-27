@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aadi Baazi</title>
+<meta name="claude:search" content="A retro many-in-one game cartridge that plays in the browser, with a numbered menu, pixel art and chip music. Its first game is Rustbloom, an original side-scrolling run and gun shooter with eight-way aiming, weapon crates and two bosses. Play with on-screen touch buttons, a keyboard or a Bluetooth controller.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#120b20">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Aadi Baazi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="screen" width="320" height="224" aria-label="Game screen"></canvas>
+<div id="controls" hidden>
+  <div id="dpad"><i></i></div>
+  <button data-key="lock">Aim</button>
+  <button data-key="fire">Fire</button>
+  <button data-key="jump">Jump</button>
+  <button data-key="pause" aria-label="Pause"><span></span></button>
+</div>
+<p id="turn">Turn your iPad sideways to play</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

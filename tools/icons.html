@@ -1,0 +1,11 @@
+<!DOCTYPE html><canvas id="c" width="64" height="64"></canvas>
+<script type="module">
+// Source of the app icon; tools/shots.cjs saves it at each size.
+import { sky, disc, rect } from '../src/core/gfx.js';
+import { drawHero } from '../src/games/rustbloom/art.js';
+const g = document.getElementById('c').getContext('2d');
+sky(g, 64, 64, ['#3b1f63', '#7a2f72', '#e2637a', '#ffb06b']); disc(g, '#ffe9b0', 42, 24, 15);
+rect(g, '#3f8f3c', 0, 52, 64, 12); rect(g, '#8fdc48', 0, 52, 64, 2);
+drawHero(g, { x: 0, y: 53, face: 1, ax: 1, ay: -1, on: true, step: 1, safe: 0, dead: 0, recoil: 0 }, 27, 1);
+window.done = true;
+</script>
