@@ -15,6 +15,7 @@ const out = process.argv[2] || 'shots', base = 'http://localhost:8080/';
   const shot = n => page.screenshot({ path: path.join(out, n + '.png') });
   await page.goto(base + '?debug'); await page.waitForTimeout(600); await shot('1-menu');
   const tap = (x, y) => page.touchscreen.tap((x / 320) * 1174 + 3, (y / 224) * 820);
+  await tap(160, 213); await page.waitForTimeout(200); await shot('1b-credits'); await tap(160, 100); await page.waitForTimeout(150);
   await tap(238, 110); await page.waitForTimeout(500); await shot('2-title');
   await tap(220, 120); await page.waitForTimeout(200); await shot('3-help'); await tap(160, 100); await page.waitForTimeout(150);
   await tap(220, 86); await page.waitForTimeout(700); await shot('4-start');

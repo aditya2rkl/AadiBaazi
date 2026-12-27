@@ -40,6 +40,7 @@ export function initInput(stageEl, controlsEl, onGesture) {
   for (const t of ['touchstart', 'touchmove', 'gesturestart', 'contextmenu', 'dblclick']) document.addEventListener(t, e => e.preventDefault(), { passive: false });
   addEventListener('blur', clearInput);
 }
+export const touched = () => { padUsed = false; };
 export function clearInput() { keys.clear(); pointers.clear(); tapped.clear(); taps = []; }
 
 export function readInput() {

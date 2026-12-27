@@ -121,7 +121,7 @@ function logo(g, x, y) {
 }
 export const rustbloom = {
   id: 'rustbloom', title: 'RUSTBLOOM', kind: 'RUN AND GUN', start: exit => new Rustbloom(exit),
-  hi: () => load('rustbloom.hi', 0),
+  by: 'AADI BAAZI', note: () => `HIGH ${pad(load('rustbloom.hi', 0))}`,
   preview(g, t) { // small moving picture for the cartridge menu
     art.drawBackdrop(g, t * 0.6); rect(g, '#3f8f3c', 0, 160, W, 6); rect(g, '#8fdc48', 0, 160, W, 2); rect(g, '#5b3140', 0, 166, W, 60);
     const ex = 300 - (t * 1.3) % 180;
