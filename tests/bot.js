@@ -9,7 +9,7 @@ export function botInput(w) {
     if (e) {
       const up = p.y - 17 - (e.y - e.h / 2), dir = e.x > p.x ? 1 : -1;
       if (up < 14) { i[dir > 0 ? 'right' : 'left'] = Math.abs(e.x - p.x) > 90 || p.face !== dir; return i; }
-      const want = e.x - up;
+      const want = Math.min(e.x - up, w.boss.name === 'MOTHER BOILER' ? w.lock + 224 : Infinity); // stay in front of the boiler
       if (Math.abs(p.x - want) > 3) i[want > p.x ? 'right' : 'left'] = true;
       else i.right = i.up = i.lock = true;
       return i;
